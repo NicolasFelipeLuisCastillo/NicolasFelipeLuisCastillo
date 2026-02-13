@@ -9,10 +9,10 @@ Here are some of my notable projects. Click on any to explore the code!
 
 <div align="center">
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [**Automatización Restaurante**]([https://github.com/NicolasFelipeLuisCastillo/repo-name](https://github.com/NicolasFelipeLuisCastillo/sistemasIA/tree/main)) | Brief description of what this project does | ![Python](https://img.shields.io/badge/-Python-3670A0?style=flat&logo=python&logoColor=white) |
-| [**WebScrapper**]([https://github.com/NicolasFelipeLuisCastillo/repo-name](https://github.com/NicolasFelipeLuisCastillo/project_webscraper)) | Brief description of what this project does | ![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white) |
+| Project | Tech Stack |
+|---------|------------|
+| [**Automatización Restaurante**]([https://github.com/NicolasFelipeLuisCastillo/repo-name](https://github.com/NicolasFelipeLuisCastillo/sistemasIA/tree/main)) | ![Python](https://img.shields.io/badge/-Python-3670A0?style=flat&logo=python&logoColor=white) |
+| [**WebScrapper**]([https://github.com/NicolasFelipeLuisCastillo/repo-name](https://github.com/NicolasFelipeLuisCastillo/project_webscraper)) | ![Python](https://img.shields.io/badge/-Python-3670A0?style=flat&logo=python&logoColor=white) |
 
 </div>
 
